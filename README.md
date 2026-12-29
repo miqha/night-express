@@ -1,12 +1,14 @@
 # Night Express · Ночной экспресс
 
+**[▶ Play now](https://miqha.github.io/night-express/) · [▶ Играть в браузере](https://miqha.github.io/night-express/)**
+
 [English](#english) · [Русский](#русский) · [index.html](./index.html)
 
 **2–3 players · One keyboard · Fully offline · Only 746 KB**
 
 **2–3 игрока · Одна клавиатура · Работает без интернета · Всего 746 КБ**
 
-![Night Express — a steam train crossing a mountain bridge by moonlight](docs/menu.jpg)
+[![Night Express — a steam train crossing a mountain bridge by moonlight](docs/menu.jpg)](https://miqha.github.io/night-express/)
 
 ## English
 
@@ -14,9 +16,13 @@ Froggy’s ahead 10–9. Take the Terminal and two new rail links put you ahead 
 
 Night Express is a party game for two or three friends sharing a laptop. Take turns picking a station. Everyone plays for it, even when someone else picked it.
 
-### Download and play
+### Play in your browser
+
+**[Launch Night Express](https://miqha.github.io/night-express/)** on one computer, choose **2 players** or **3 players** and select **New game**. Once the page loads, you can keep playing offline as long as the tab stays open. The website and the downloaded file keep separate saves.
 
 Night Express is designed for **Windows, macOS, Linux and ChromeOS**. You’ll need a physical keyboard and a recent desktop browser with JavaScript enabled. Tested offline in Chrome on macOS.
+
+### Download for offline play
 
 The entire game fits in **one small file** (`index.html`, 746,406 bytes), including all artwork, sounds, questions and both languages. The full ZIP with source code and screenshots is about **1.6 MB**.
 
@@ -68,9 +74,13 @@ Night Express is distributed under the [MIT License](./LICENSE). A copy is inclu
 
 «Ночной экспресс» — игра для двоих или троих за одним ноутбуком. Станции выбираете по очереди. За каждую сражаетесь все вместе.
 
-### Как скачать и запустить
+### Как играть без скачивания
+
+**[Откройте «Ночной экспресс» в браузере](https://miqha.github.io/night-express/)** на одном компьютере. Нажмите **RU** вверху справа, выберите **2 игрока** или **3 игрока** и нажмите **Новая игра**. Когда страница загрузится, можно отключить интернет и играть, пока вкладка открыта. У сайта и скачанного файла отдельные сохранения.
 
 Игра рассчитана на компьютеры с **Windows, macOS, Linux и ChromeOS**. Понадобятся физическая клавиатура и современный браузер с включённым JavaScript. Запуск без интернета проверен в Chrome на macOS.
+
+### Как скачать игру для поездки
 
 Вся игра вместе с графикой, звуками, вопросами и обоими языками помещается в **один небольшой файл** (`index.html`, 746 406 байт). Полный ZIP-архив с исходным кодом и скриншотами весит около **1,6 МБ**.
 
