@@ -1,0 +1,5 @@
+.hud .player .spread{gap:.4em}
+.hud .combo{font-size:.77em;letter-spacing:-.02em;color:var(--gold);white-space:nowrap;margin-left:auto}
+.hud .combo.finish{color:#fff3ba}
+.hud .comboLine{height:3px;width:100%;margin-top:4px;background:var(--gold);transform-origin:left center;transform:scaleX(0)}
+.arena .tip b{color:var(--gold)}

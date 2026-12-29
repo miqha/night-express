@@ -1,0 +1,4 @@
+.enGoal{display:flex;align-items:center;justify-content:center;gap:.45em;font-size:2em;color:var(--gold);margin:.65em 0 .35em}
+.enCab{border-top:3px solid var(--p);padding:.9em .35em .3em}
+.enCab>strong{font-size:2.4em;background:#09142c;width:90%;padding:.22em 0;font-variant-numeric:tabular-nums}
+.enCab .keys{width:93%}.enCab .keyChoice{flex:1;line-height:1.55}.enCab .racer{max-width:95%}

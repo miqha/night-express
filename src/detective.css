@@ -1,0 +1,8 @@
+.detTitle{text-align:center;margin:1.15em 0}
+.detTitle p{margin-top:.35em;font-size:1.15em;font-weight:680}
+.detCard{text-align:center;padding:.72em .35em .86em;gap:.45em}
+.detCard strong{font-size:1.12em;min-height:2.55em;text-wrap:balance}
+.detCard small{font-weight:680}
+.detPortrait{display:flex;align-items:center;font-size:1.25em;gap:.43em;font-weight:790}
+.detPortrait svg{width:2.2em;height:2.2em;shape-rendering:crispEdges;background:#0d1832;border:1px solid #546a93;border-radius:4px}
+@media(max-width:720px){.detCard strong{font-size:.96em}.detPortrait{font-size:1em}.detCard .keys{gap:3px}}

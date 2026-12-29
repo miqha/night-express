@@ -1,0 +1,33 @@
+body.settings:has(.routeSetup){--toolbar-top:.6em}
+.routeSetup{width:min(94vw,calc(966 * var(--s)));padding:1.28em 1.9em 1.46em;margin-top:2.55em}
+.routeSetup h2{font-size:1.8em}
+.routeSetup .picker{margin:1.1em 0;gap:1.5em}
+.routeSetup .picker>.player{display:grid;grid-template-columns:4.25em minmax(0,1fr);align-items:center;gap:.38em .7em}
+.routeSetup .picker canvas{grid-row:span 2;width:4.25em;height:4.25em;margin:0}
+.routeSetup .picker input{font-size:1.05em;padding:.35em}
+.routeSetup .picker .keys{margin:0}
+.routeSetup .strip{padding:.8em 0}
+.routeSetup .foot{margin-top:1em}
+.stationHeader{margin:.65em 0 .58em;flex-wrap:wrap;gap:.5em}
+.stationHeader strong{font-size:1.15em}
+.stationHeader .row{gap:.65em}
+.stationHeader .quiet{color:var(--gold);font-size:.92em;min-height:2.2em}
+.stationHeader .quiet:disabled{color:var(--soft);opacity:.56}
+#stationCount{font-size:.88em;color:var(--pos);font-variant-numeric:tabular-nums;font-weight:700}
+#stationCount.danger{color:var(--red)}
+.stationGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.48em}
+.stationOption{padding:.53em .75em;min-height:2.48em;border:1.5px solid #35456c;border-radius:6px;justify-content:start;gap:.65em;background:#0a1430;color:#a6b6d7;font-weight:650;font-size:.98em}
+.stationOption[aria-pressed=true]{border-color:#546fa3;background:#1a3055;color:var(--chalk);box-shadow:inset 0 2px #ffffff09}
+.stationOption[aria-pressed=true]>svg{color:var(--gold)}
+.stationOption:hover{background:#263e68;border-color:#96abda}
+.stationTick{margin-left:auto;border:1.5px solid #697eab;border-radius:3px;display:grid;place-items:center;width:1.03em;height:1.03em}
+.stationTick svg{width:.82em;height:.82em;color:#071627;visibility:hidden}
+.stationOption[aria-pressed=true] .stationTick{background:var(--pos);border-color:var(--pos)}
+.stationOption[aria-pressed=true] .stationTick svg{visibility:visible}
+#launch:disabled{opacity:.48;filter:grayscale(.45)}
+@media(max-width:750px){
+ .routeSetup{padding:1.35em 1em}
+ .routeSetup .picker{gap:.65em}
+ .routeSetup .picker>.player{display:flex;flex-direction:column;gap:.5em}
+ .stationGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

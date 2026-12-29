@@ -1,0 +1,13 @@
+.lobby{gap:calc(21 * var(--s));padding:1.6em 0}
+.wordmark{width:calc(396 * var(--s))}
+.menu{width:min(86vw,calc(350 * var(--s)));gap:calc(10 * var(--s));font-size:calc(20 * var(--s))}
+.menu button{min-height:2.55em;padding:.5em 1em}
+.menu #dilemmas svg{color:#ff9974}.menu #team svg{color:#62e4be}.menu #estimates svg{color:#bc9aff}
+.saloon{margin:4.7em auto 2em}.saloon .timer{margin:1em 0}
+.sideTopic{text-align:center;color:var(--gold);font-weight:750;margin:2.1em 0 .7em}
+.sideQ{font-size:1.78em;line-height:1.27;text-align:center;text-wrap:balance;margin:0 auto 1.1em}
+.sideAnswer{text-align:center;border-radius:6px;background:#1a3051;padding:1em;margin-top:1em}
+.sideAnswer h3{color:var(--pos);margin-bottom:.4em}
+.saloon .answer{overflow-wrap:anywhere;min-width:0}.saloon .answer strong{font-size:1.1em;max-width:100%}
+#guess{max-width:48%;font-size:1.4em;background:#07112a;border:2px solid var(--p);color:var(--p);border-radius:5px;padding:.45em;text-align:center}
+.saloon .foot,.saloon .row{flex-wrap:wrap}

@@ -1,0 +1,426 @@
+0 One player gives clues and the other guesses. A correct guess earns the station and gives the clue giver 2 points. If the guesser already owns it, they keep it.
+1 Quiz
+2 Three questions in a row. Press your key under the right answer. You get one try per question. Most correct answers wins. Ties go to the player who spent less time on correct answers.
+3 Logic
+4 Solve the puzzle and press your key under the answer. The fastest correct answer wins the station. You get one try.
+5 Words
+6 Unscramble the letters or find the word connecting three clues. Buzz first with your middle key to get 5 seconds to answer aloud. Pass to let others try. The other players check the answer.
+7 The Hat
+8 The player who picked the station has 20 seconds to explain a word. Avoid the word, related forms and the three forbidden words. The first correct guess wins the station. The clue giver earns 2 points.
+9 Signal
+10 Test your reflexes, memory or sense of time. Check the rules before the start. Each player uses three keys.
+11 Fight
+12 Fight on the roof for 30 seconds. The last player standing or the player with the most health wins. Damage dealt breaks a tie.
+13 Heist
+14 Four heists. Secretly choose one of three safes. Players who pick the same safe get nothing. Most loot wins. Successful heists break a tie.
+15 Engineer
+16 Get as close as possible to the target speed. Use three keys for actions and the top key to undo. Fewer steps, then less time, break a tie.
+17 Handcar
+18 Go as far as you can in 10 seconds. Alternate your left and right keys, starting on the left. A mistake costs you distance.
+19 Auction
+20 You have 5 tokens for 5 lots. Secretly bid 0, 1 or 2. All bids are spent. The highest single bidder takes the prize. If the top bid ties or everyone passes, the prize rolls over. Most points wins.
+21 Mines
+22 Find one safe spot in each row. The numbers at the top tell you how often to visit each column. Only some mines are marked. Move down five rows, straight or diagonally. Most correct steps wins. Speed breaks a tie.
+23 Ricochet
+24 Catch the ball for 20 seconds. Use three keys to move your paddle left, center or right. Pick a lane again before every bounce. Each catch earns a point. Longest streak breaks a tie.
+25 Detectives
+26 Two cases, 16 seconds each. One of three passengers hid the ticket. You know how many statements are true. Press your key under the culprit. Most cases solved wins. Time spent on correct answers breaks a tie.
+27 Bridges
+28 Capture bridges worth 4, 5 and 6 points. Secretly send a squad to one bridge each turn. Squad sizes are 1, 2, 3, 2 and 1. Troops stay put. After five turns, the largest force on each bridge takes its points. Tied bridges score nothing.
+29 Balance
+30 Load two cars to the same weight. Take cargo from left to right. The left and right keys load the matching car. The middle key skips a load. Use the top key to undo before the last load. Heaviest balanced train wins. Speed breaks a tie.
+31 Relays
+32 Light all five lamps. Each key toggles the lamps listed on it. Lit lamps go dark and dark ones light up. Solve as many of the three circuits as you can. Fewer presses, then less time, break a tie.
+33 Player count
+34 2 players
+35 3 players
+36 Pause (Esc)
+37 Mute
+38 Turn sound on
+39 Exit full screen
+40 Full screen
+41 Use ⌃ ⌘ F to enter full screen in your browser
+42 Close
+43 Pause
+44 You can start another fight from the menu.
+45 You can return to the menu. If you leave mid-round, you’ll resume on the map before this turn.
+46 Saving is disabled in this browser. Your game will stay in this tab.
+47 Continue
+48 Main menu
+49 How to play
+50 One player uses A, S, D and W. The other uses the arrow keys. Take turns picking a station.
+51 Split the keyboard into three sections. Every three turns, the next player gets first pick.
+52 Everyone plays every challenge.
+53 How to win
+54 Score the most points. If one player captures all 13 stations, the game ends early. Each station is worth
+55 , the central station with a star is worth
+56 . Each direct link between two of your stations adds
+57 . Capturing a rival’s station immediately updates points and links.
+58 On the map
+59 Pick an unclaimed or rival station. The challenge winner takes it. If the owner wins or nobody wins, ownership stays the same. Only challenges selected at setup can appear on the map or when switching tracks.
+60 Once per game, each player can
+61 switch tracks
+62 to replace the challenge before playing. This costs a switch only when the turn ends.
+63 Sixteen challenges
+64 Ties and pauses
+65 If points are tied, the player who won more challenges wins. Still tied? Share the win. Press Esc to pause. The map is saved after every turn if local storage is available.
+66 Got it
+67 Night Express
+68 New game
+69 Dilemmas
+70 Team quiz
+71 Closest guess
+72 Rooftop fight
+73 Turn
+74 of
+75 Two players · one keyboard
+76 Three players · one keyboard
+77 Who’s on board?
+78 Enter your names and try your keys. Russian keyboard layouts work too.
+79 Player name
+80 Free fight · 30 seconds
+81 Your map and campaign score will stay safe.
+82 Game length
+83 turns
+84 Controls
+85 All aboard!
+86 Each player picks a station
+87 times
+88 times
+89 Choose different names
+90 Start over?
+91 Turns left in your saved game —
+92 . A new game will replace it.
+93 Cancel
+94 Storage unavailable. Keep this tab open until the end of the game.
+95 Rules
+96 picks a station
+97 , unclaimed
+98 Pick an unclaimed or rival station
+99 Stations score +2, the starred terminal scores +3 and each direct link between your stations adds +1.
+100 Score
+101 Game score
+102 Stations score 2, the terminal scores 3 and each link adds 1. The Hat column shows clue bonuses. Challenge wins break a tie.
+103 You own this station. Pick another one.
+104 Unclaimed. Capture it to earn
+105 point
+106 points
+107 points
+108 Owner —
+109 . Capture it to gain +
+110 , the owner loses
+111 Give clues for +2 points. The guesser takes the station.
+112 Current challenge
+113 Deselect
+114 Change game
+115 Undo switch
+116 Play!
+117 Switch tracks
+118 Once per game you can swap a station’s challenge. You can change your mind until you start.
+119 Player
+120 Stations
+121 Links
+122 Wins
+123 Points
+124 Station held
+125 Station defended!
+126 Station captured!
+127 Station unclaimed
+128 Nobody won.
+129 holds
+130 takes
+131 earns +2 for giving clues.
+132 Game over
+133 Next pick
+134 Final scores
+135 Back to map
+136 Winner —
+137 Shared victory!
+138 Challenge wins broke the tie.
+139 The express has reached its final stop.
+140 Play again
+141 Traffic light
+142 Press your middle key when the light turns green and you see GO! Other signals are traps. A false start knocks you out of this round.
+143 Inner clock
+144 Press your middle key exactly TARGET seconds after Start! The timer vanishes after one second. Closest to the target wins.
+145 Memory
+146 Memorize the arrows. When they disappear, repeat the sequence from left to right. Left key ←, middle ↓, right →. A mistake resets your sequence.
+147 Outer keys move, top key jumps. The middle key attacks. Hold until the flash, then release to shoot. Your fighter faces rivals automatically and blocks some damage while idle.
+148 gives clues, the other player guesses.
+149 gives clues, the other two guess.
+150 Avoid the word, related forms and the three forbidden words. The guesser takes the station. The clue giver earns 2 points.
+151 Speed quiz
+152 Clue giver
+153 Guesser
+154 Fight for 30 seconds. Land hits within 1.8 seconds of each other. The third hit breaks a block and adds 5 damage. Mix a punch, flying kick and shot for +10.
+155 Guessers, look away! Only the clue giver should see the screen.
+156 Get ready for the countdown.
+157 Use your own section of the keyboard.
+158 Show word
+159 Start
+160 s
+161 Out
+162 of 3
+163 Thinking…
+164 Press your key under the answer
+165 Locked in
+166 Time’s up
+167 Correct
+168 Miss ·
+169 Correct answer —
+170 Next…
+171 Result
+172 Miss
+173 No answer
+174 of 3 correct
+175 Answer ·
+176 Time on hits ·
+177 Attempts ·
+178 Answer —
+179 Total time on correct answers breaks a tie.
+180 No buzz
+181 Win
+182 I know!
+183 Buzz with your middle key, then answer aloud
+184 Your turn
+185 , say your answer!
+186 Pass
+187 Check answer
+188 Check the answer
+189 On the card
+190 got it right? The others decide.
+191 No
+192 Yes, count it
+193 Wrong
+194 The Hat ·
+195 Guessers, no peeking!
+196 Forbidden words
+197 Hide and start
+198 Once the card is hidden, call the guessers back.
+199 gives clues
+200 Guess aloud. The clue giver stops the timer.
+201 Got it!
+202 Pass or forbidden word
+203 If you passed, pick “Nobody”.
+204 Who guessed first before the buzzer?
+205 Nobody or rule broken
+206 Clue giver
+207 +2 points
+208 No bonus
+209 Guessed it
+210 Missed it
+211 The word was «
+212 Get ready
+213 Only on green
+214 Target —
+215 seconds
+216 Watch first, then repeat
+217 ms
+218 False start
+219 Too late
+220 Reaction
+221 No score
+222 Off by ·
+223 Sequence
+224 Errors ·
+225 Sequence —
+226 s.
+227 Fastest reaction without a false start wins.
+228 Ready
+229 Done!
+230 GO!
+231 WAIT
+232 STOP
+233 Start!
+234 Press after
+235 Memorize!
+236 ?.?? s
+237 Repeat
+238 Left · middle · right
+239 th
+240 Heist ·
+241 of 4
+242 Pick a safe in secret. A shared safe pays nothing.
+243 Choosing…
+244 7 seconds to choose
+245 Empty
+246 Loot +
+247 Ambush · 0
+248 Next heist…
+249 Split the loot
+250 Loot ·
+251 Successful heists
+252 Successful heists break a tie.
+253 move
+254 jump
+255 hit
+256 Land 3 hits
+257 up to 1.8 s apart. The third breaks a block. Three different attacks add 10 damage, otherwise 5.
+258 Break +
+259 Punch
+260 Kick
+261 Shot
+262 KO
+263 Knockout!
+264 Time!
+265 HP · damage
+266 Combo ×
+267 No combo
+268 Fight!
+269 Draw!
+270 Rematch
+271 Alternate the outer keys, starting on the left. Each mistake costs 2 meters.
+272 0 m
+273 Errors · 0
+274 Press the highlighted key!
+275 m
+276 The race lasted 10 seconds.
+277 Auction ·
+278 of 5
+279 Prize ·
+280 Next ·
+281 Last lot · a tie loses the prize
+282 pts · tokens
+283 Bid 0 to pass or spend 1 or 2 tokens. You have 6 seconds.
+284 Bid
+285 pts
+286 takes
+287 Prize lost
+288 Prize rolls over to the next lot
+289 Tokens spent ·
+290 Bid locked
+291 Plot a route
+292 The numbers count visits to each column. One safe spot per row.
+293 Start in row 1 and pick a column per step. No jumping between the outer lanes.
+294 Your route locks after step five.
+295 Undo ·
+296 of 5 correct
+297 Unfinished
+298 The safe path is green.
+299 Top to bottom ·
+300 ·  Speed breaks a tie.
+301 Mine here!
+302 Adjacent lanes only
+303 Done ·
+304 km/h
+305 Reach the target in up to five moves. Use the top key to undo.
+306 5 moves left
+307 Hitting the target locks your result. Stay between 0 and 250 km/h.
+308 km/h ·
+309 off by
+310 exact!
+311 No moves
+312 Moves ·
+313 One route ·
+314 km/h.
+315 Out of range
+316 Exact!
+317 Can undo
+318 Moves left ·
+319 Leo
+320 Leo
+321 Mira
+322 Mira
+323 Ian
+324 Ian
+325 Kira
+326 Kira
+327 Stan
+328 Stan
+329 Zoe
+330 Zoe
+331 Tim
+332 Tim
+333 Nika
+334 Nika
+335 me
+336 The ticket is
+337 not
+338 with
+339 is telling the truth
+340 is lying
+341 Detectives · Case
+342 of 2
+343 Who has the ticket?
+344 Only one passenger is telling the truth.
+345 Exactly two passengers are telling the truth.
+346 Statement
+347 Press your key under the ticket holder.
+348 True
+349 False
+350 The ticket is with
+351 Checking results…
+352 Next up, case two.
+353 Solved ·
+354 Time spent on correct answers breaks a tie.
+355 Court for player
+356 Pick a lane
+357 Catch the ball at the bottom. Set your paddle again for each bounce.
+358 +1 · Streak
+359 Catches
+360 Best streak ·
+361 The longest streak breaks a tie.
+362 Bridges ·
+363 Reinforcements
+364 West
+365 Center
+366 East
+367 Choose a bridge in secret. The largest force on each bridge takes its points.
+368 Skipped
+369 Bridge color shows the leader. Gray means a tie.
+370 Adding up bridge points
+371 No bridges
+372 Only the troops in place after turn five count. A tied bridge scores nothing.
+373 Cargo, t
+374 Assign all 6 loads. The middle key leaves a load on the platform.
+375 Left
+376 Right
+377 After the sixth choice the cars leave. Match their weights.
+378 t  /
+379 t
+380 Now
+381 t /
+382 Best possible per car
+383 t ·
+384 Relays ·
+385 Light all five lamps. Each key toggles every lamp listed on it.
+386 Lamps are numbered left to right.
+387 Presses ·
+388 · Solved
+389 Solution ·
+390 Solved
+391 Only solved circuits count toward presses and time.
+392 Reset
+393 Progress is available only in this tab.
+394 This clears the score and history for “
+395 ” only. All cards will return to the deck.
+396 Start over
+397 Results
+398 Next
+399 All
+400 questions discussed
+401 Team ·
+402 Victory ·
+403 and
+404 No cards left. Select Reset to play again.
+405 Who can get closest?
+406 Pass the keyboard around. Guesses are revealed together. Everyone tied for closest earns a point.
+407 Player
+408 Start
+409 Enter different names
+410 Take turns answering and explaining your choice.
+411 correct out of
+412 Talk it over and agree on one answer.
+413 Reveal answer
+414 Missed it
+415 Got it
+416 Estimate
+417 No peeking. Your guess will be hidden after you submit.
+418 Submit
+419 Enter a number with up to 4 decimal places
+420 Your number
+421 Station types
+422 Select all
+423 Clear all
+424 Choose at least one type
+425 Challenges in this game
